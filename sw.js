@@ -1,9 +1,10 @@
-const CACHE_NAME = 'liftlog-v2';
+const CACHE_NAME = 'liftlog-v3';
 const ASSETS = [
   '/liftlog/',
   '/liftlog/index.html',
   '/liftlog/manifest.json',
-  '/liftlog/icon-192.png'
+  '/liftlog/icon-192.png',
+  '/liftlog/chart.umd.min.js'
 ];
 
 self.addEventListener('install', e => {
@@ -23,6 +24,7 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET') return;
   e.respondWith(
     caches.match(e.request).then(cached => cached || fetch(e.request))
   );
