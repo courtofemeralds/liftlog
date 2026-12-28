@@ -1,19 +1,12 @@
+
 {
   "name": "LiftLog",
   "short_name": "LiftLog",
-  "description": "Track your lifts, see your progress",
-  "start_url": "/liftlog/",
-  "scope": "/liftlog/",
+  "description": "Track your lifts and see your progress",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f2f2f7",
   "theme_color": "#f2f2f7",
-  "orientation": "any",
-  "icons": [
-    {
-      "src": "/liftlog/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
+  "orientation": "any"
 }
